@@ -1,0 +1,10 @@
+.git
+.github
+.vscode
+.idea
+**/target
+.env
+password.env
+*.log
+backup_*.sql
+ecomove_db.sql

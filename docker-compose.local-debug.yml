@@ -1,0 +1,7 @@
+# Solo para pruebas locales si quieres inspeccionar RabbitMQ desde el navegador.
+# En cloud NO uses este archivo.
+services:
+  rabbitmq:
+    ports:
+      - "5671:5671"
+      - "15672:15672"
